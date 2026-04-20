@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impact of social media</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <h1>Enter the details to know the prediction</h1>
+
+    <form action="/predict" method="POST">
+        <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Age</label>
+            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" name="Age" placeholder="Age">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Gender</label>
+            <input type="text" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Academic_Level</label>
+            <input type="text" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Avg_Daily_Usage_Hours</label>
+            <input type="text" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Most_Used_Platform</label>
+            <input type="text" name="Most_Used_Platform" placeholder="Most_Used_Platform" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Sleep_Hours_Per_Night</label>
+            <input type="text" name="Sleep_Hours_Per_Night" placeholder="Sleep_Hours_Per_Night" name="Affects_Academic_Performance" placeholder="Affects_Academic_Performance" name="Most_Used_Platform" placeholder="Most_Used_Platform" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Mental_Health_Score</label>
+            <input type="text" name="Mental_Health_Score" placeholder="Mental_Health_Score" name="Sleep_Hours_Per_Night" placeholder="Sleep_Hours_Per_Night" name="Affects_Academic_Performance" placeholder="Affects_Academic_Performance" name="Most_Used_Platform" placeholder="Most_Used_Platform" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+        <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Affects_Academic_Performance</label>
+            <input type="text" name="Affects_Academic_Performance" placeholder="Affects_Academic_Performance" name="Sleep_Hours_Per_Night" placeholder="Sleep_Hours_Per_Night" name="Affects_Academic_Performance" placeholder="Affects_Academic_Performance" name="Most_Used_Platform" placeholder="Most_Used_Platform" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours" name="Academic_Level" placeholder="Academic_Level" class="form-control" id="exampleInputPassword1" name="Gender" placeholder="Gender">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Predict</button>
+    </form>
+    <!-- <form action="/predict" method="post">
+        <input type="text" name="Age" placeholder="Age">
+        <input type="text" name="Gender" placeholder="Gender">
+        <input type="text" name="Academic_Level" placeholder="Academic_Level">
+        <input type="text" name="Avg_Daily_Usage_Hours" placeholder="Avg_Daily_Usage_Hours">
+        <input type="text" name="Most_Used_Platform" placeholder="Most_Used_Platform">
+        <input type="text" name="Affects_Academic_Performance" placeholder="Affects_Academic_Performance">
+        <input type="text" name="Sleep_Hours_Per_Night" placeholder="Sleep_Hours_Per_Night">
+        <input type="text" name="Mental_Health_Score" placeholder="Mental_Health_Score">
+        <button type="submit">Predict</button>
+    </form> -->
+
+    <h3>{{ result }}</h3>
+</body>
+</html>
